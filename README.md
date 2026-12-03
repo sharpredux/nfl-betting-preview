@@ -2,6 +2,8 @@
 
 An Agent Skill for sourced NFL matchup predictions and research on the full-game spread, total, and moneyline. A named matchup defaults to its next scheduled meeting. Ask explicitly for a local date slate, numbered NFL week, or named playoff round. Display times and date windows default to Asia/Manila.
 
+Each upcoming or live matchup preview includes an outright winner pick when the evidence supports one, even when the betting call is a pass.
+
 ## Install
 
 Clone the public repository into your Codex skills directory.
